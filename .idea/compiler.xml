@@ -10,6 +10,7 @@
         <module name="ch5-ex1" />
         <module name="ch3-ex3" />
         <module name="ch3-ex4" />
+        <module name="ch9-ex1" />
       </profile>
       <profile name="Annotation profile for ch6-ex1" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -29,6 +30,7 @@
       <module name="ch3-ex4" options="-parameters" />
       <module name="ch5-ex1" options="-parameters" />
       <module name="ch6-ex1" options="-parameters" />
+      <module name="ch9-ex1" options="-parameters" />
     </option>
   </component>
 </project>
